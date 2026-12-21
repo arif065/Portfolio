@@ -39,7 +39,7 @@
     document.body.classList.toggle("paused",paused);
     motion.hidden=reduced.matches;
     motion.textContent=paused?"Resume motion":"Pause motion";
-    get("#emblem").disabled=paused||reduced.matches;
+    get("#emblem").disabled=paused||reduced.matches||get("#emblem").classList.contains("fallback");
     document.dispatchEvent(new Event("motionchange"));
   }
   applyMotion();
@@ -154,7 +154,8 @@
   }
   window.addEventListener("hashchange",followHash);
   dialog.addEventListener("click",e=>{
-    if(e.target===dialog && !dialog.matches(":hover"))dialog.close();
+    const r=dialog.getBoundingClientRect();
+    if(e.target===dialog && (e.clientX<r.left || e.clientX>r.right || e.clientY<r.top || e.clientY>r.bottom))dialog.close();
   });
   dialog.addEventListener("close",()=>{
     if(keys.includes(location.hash.slice(1)))history.replaceState(null,"","#projects");

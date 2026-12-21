@@ -5,7 +5,14 @@
   const scene = document.querySelector('#home');
   const still = matchMedia('(prefers-reduced-motion: reduce)');
   const gl = canvas.getContext('webgl', { alpha: true, antialias: true, powerPreference: 'low-power' });
-  if (!gl) return;
+  function staticLogo() {
+    const emblem=canvas.parentElement;
+    emblem.classList.remove('ready');
+    emblem.classList.add('fallback');
+    emblem.disabled=true;
+    emblem.setAttribute('aria-label','Arif Irfan monogram');
+  }
+  if (!gl) return staticLogo();
 
   const vertex = `
     attribute vec3 point, normal;
@@ -80,8 +87,8 @@
     gl.attachShader(program,shader(gl.VERTEX_SHADER,vertex));
     gl.attachShader(program,shader(gl.FRAGMENT_SHADER,fragment));
     gl.linkProgram(program);
-    if (!gl.getProgramParameter(program,gl.LINK_STATUS)) return;
-  } catch { return; }
+    if (!gl.getProgramParameter(program,gl.LINK_STATUS)) return staticLogo();
+  } catch { return staticLogo(); }
   gl.useProgram(program);
   const triangles=[];
   function solid(contour, center) {
@@ -166,7 +173,7 @@
   function refresh(){
     cancelAnimationFrame(frame);
     last=0;
-    if(visible&&!document.hidden) frame=requestAnimationFrame(draw);
+    if(visible&&!document.hidden&&!gl.isContextLost()) frame=requestAnimationFrame(draw);
   }
   scene.addEventListener('pointermove',e=>{
     if(e.pointerType!=='mouse'||!active())return;
@@ -179,7 +186,7 @@
   new IntersectionObserver(([e])=>{visible=e.isIntersecting;refresh()}).observe(scene);
   document.addEventListener('visibilitychange',refresh);
   document.addEventListener('motionchange',refresh);
-  canvas.addEventListener('webglcontextlost',()=>{cancelAnimationFrame(frame);emblem.classList.remove('ready');});
+  canvas.addEventListener('webglcontextlost',()=>{cancelAnimationFrame(frame);staticLogo();});
   still.addEventListener('change',refresh);
   size();
   refresh();
