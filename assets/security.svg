@@ -1,0 +1,25 @@
+<svg width="900" height="680" viewBox="0 0 900 680" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<title>A secure network around a connected device</title>
+<defs>
+  <radialGradient id="surface" cx="42%" cy="26%" r="78%"><stop stop-color="#e4f2eb"/><stop offset="1" stop-color="#869f9f"/></radialGradient>
+  <filter id="soft" x="-50%" y="-100%" width="200%" height="300%"><feGaussianBlur stdDeviation="22"/></filter>
+  <filter id="drop" x="-100%" width="300%" y="-100%" height="300%"><feDropShadow dx="10" dy="14" stdDeviation="13" flood-color="#050915" flood-opacity=".28"/></filter>
+  <radialGradient id="ball" cx="32%" cy="18%" r="80%"><stop stop-color="#59696c"/><stop offset=".42" stop-color="#142527"/><stop offset=".8" stop-color="#071113"/><stop offset=".97" stop-color="#263538"/><stop offset="1" stop-color="#778688"/></radialGradient><radialGradient id="bead" cx="28%" cy="26%" r="77%"><stop stop-color="white"/><stop offset=".2" stop-color="#c4eeee"/><stop offset=".58" stop-color="#2b4248"/><stop offset=".63" stop-color="#051114"/><stop offset=".91" stop-color="#31464b"/><stop offset="1" stop-color="#bcd7d1"/></radialGradient>
+<pattern width="26" height="26" id="dots" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#1b3232" opacity=".25"/></pattern>
+<clipPath id="globe"><circle r="165"/></clipPath>
+</defs>
+<rect width="900" height="680" fill="url(#surface)"/>
+<rect width="900" height="680" fill="url(#dots)"/>
+<g transform="translate(450 340)">
+<ellipse cy="233" rx="160" ry="22" filter="url(#soft)" opacity=".33"/>
+<g stroke="#2c4446" stroke-width="1.5" fill="none"><ellipse rx="296" ry="102" transform="rotate(0)"/><ellipse rx="296" ry="102" transform="rotate(48)"/><ellipse rx="296" ry="102" transform="rotate(-48)"/><ellipse rx="296" ry="102" transform="rotate(90)"/></g>
+<circle r="165" fill="url(#ball)" stroke="white"/>
+<g fill="none" stroke="#b8ecea" stroke-width="1" opacity=".3" clip-path="url(#globe)" transform="rotate(-30)">
+<ellipse rx="165.00" ry="165"/><ellipse rx="163.59" ry="165"/><ellipse rx="159.38" ry="165"/><ellipse rx="152.44" ry="165"/><ellipse rx="142.89" ry="165"/><ellipse rx="130.90" ry="165"/><ellipse rx="116.67" ry="165"/><ellipse rx="100.45" ry="165"/><ellipse rx="82.50" ry="165"/><ellipse rx="63.14" ry="165"/><ellipse rx="42.71" ry="165"/><ellipse rx="21.54" ry="165"/>
+<path d="M-165 -150q165 53 330 0"/><path d="M-165 -133.5q165 47 330 0"/><path d="M-165 -117q165 41 330 0"/><path d="M-165 -100.5q165 35 330 0"/><path d="M-165 -84q165 29 330 0"/><path d="M-165 -67.5q165 23 330 0"/><path d="M-165 -51q165 17 330 0"/><path d="M-165 -34.5q165 11 330 0"/><path d="M-165 -18q165 5 330 0"/><path d="M-165 -1.5q165 -1 330 0"/><path d="M-165 15q165 -7 330 0"/><path d="M-165 31.5q165 -13 330 0"/><path d="M-165 48q165 -19 330 0"/><path d="M-165 64.5q165 -25 330 0"/><path d="M-165 81q165 -31 330 0"/><path d="M-165 97.5q165 -37 330 0"/><path d="M-165 114q165 -43 330 0"/><path d="M-165 130.5q165 -49 330 0"/><path d="M-165 147q165 -55 330 0"/>
+</g>
+<rect x="-49" y="-12" width="98" height="77" rx="14" fill="#dfedcd"/>
+<path d="M-32-11V-35a32 32 0 1 1 64 0V-11" stroke="#dfedcd" stroke-width="13" fill="none"/>
+<path d="M-5 25a11 11 0 1 1 10 0L8 43H-8Z" fill="#0b1414"/>
+<circle transform="rotate(0)" cx="296.0" cy="0.0" r="24" fill="url(#bead)"/><circle transform="rotate(0)" cx="-293.1" cy="-14.2" r="18" fill="url(#bead)"/><circle transform="rotate(48)" cx="-261.4" cy="-47.9" r="29" fill="url(#bead)"/><circle transform="rotate(-48)" cx="294.9" cy="-8.9" r="19" fill="url(#bead)"/><circle transform="rotate(90)" cx="294.9" cy="8.9" r="14" fill="url(#bead)"/><circle transform="rotate(90)" cx="-239.5" cy="-60.0" r="12" fill="url(#bead)"/><circle transform="rotate(-48)" cx="-274.4" cy="38.2" r="14" fill="url(#bead)"/><circle transform="rotate(48)" cx="295.3" cy="7.1" r="21" fill="url(#bead)"/></g>
+</svg>

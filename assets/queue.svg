@@ -1,0 +1,26 @@
+<svg width="900" height="680" viewBox="0 0 900 680" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<title>Three paper tickets in a food order queue</title>
+<defs>
+  <radialGradient id="surface" cx="42%" cy="26%" r="78%"><stop stop-color="#ff9854"/><stop offset="1" stop-color="#db4716"/></radialGradient>
+  <filter id="soft" x="-50%" y="-100%" width="200%" height="300%"><feGaussianBlur stdDeviation="22"/></filter>
+  <filter id="drop" x="-100%" width="300%" y="-100%" height="300%"><feDropShadow dx="10" dy="14" stdDeviation="13" flood-color="#050915" flood-opacity=".28"/></filter>
+  <linearGradient id="paper" x1="0" x2=".81" y2="1"><stop stop-color="#fefdf4"/><stop offset=".75" stop-color="#ede8d9"/><stop offset="1" stop-color="#cfcab9"/></linearGradient>
+<pattern id="bars" width="36" height="48" patternUnits="userSpaceOnUse"><path d="M1 0V48M6 0V48M17 0V48M27 0V48M31 0V48" stroke="black" stroke-width="2"/><path d="M11 0V48M22 0V48" stroke="black" stroke-width="4"/></pattern>
+<g id="ticket" fill="#151718" font-family="Arial, sans-serif">
+<path d="M-151-215Q-151-225-141-225H141Q151-225 151-215V82a18 18 0 0 0 0 36V214Q151 225 140 225H-140Q-151 225-151 214V118a18 18 0 0 0 0-36Z" fill="url(#paper)" stroke="#fff9" stroke-width="2"/>
+<path d="M-128 100H128" stroke="#191a19" stroke-dasharray="8 6" stroke-width="2"/>
+<path d="M-106-139H106" stroke="#191a19" stroke-width="3"/>
+<text x="0" y="-162" text-anchor="middle" font-weight="bold" font-size="22" letter-spacing="2">ORDER NO.</text>
+<rect x="-106" y="139" width="212" height="49" fill="url(#bars)"/>
+<g fill="none" stroke="#191a19" stroke-width="5" stroke-linecap="round"><path d="M-32 53Q0-3 32 53ZM-39 54H39M0 22V17"/><path d="M-53 26V53M53 26V53"/></g>
+</g>
+</defs>
+<rect width="900" height="680" fill="url(#surface)"/>
+<ellipse cx="443" cy="532" rx="246" ry="45" filter="url(#soft)" opacity=".3"/>
+<g transform="translate(328 347) rotate(-22)" filter="url(#drop)">
+<use xlink:href="#ticket"/><text y="-13" fill="#161615" font-size="133" font-weight="bold" letter-spacing="-8" text-anchor="middle" font-family="Arial,sans-serif">103</text></g>
+<g transform="translate(574 347) rotate(20)" filter="url(#drop)">
+<use xlink:href="#ticket"/><text y="-13" fill="#161615" font-size="133" font-weight="bold" letter-spacing="-8" text-anchor="middle" font-family="Arial,sans-serif">102</text></g>
+<g transform="translate(450 322) rotate(-5)" filter="url(#drop)">
+<use xlink:href="#ticket"/><text y="-13" fill="#161615" font-size="133" font-weight="bold" letter-spacing="-8" text-anchor="middle" font-family="Arial,sans-serif">101</text></g>
+</svg>

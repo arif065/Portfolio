@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en-MY">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#dde2e8">
+  <title>Arif Irfan — Software Engineering Portfolio</title>
+  <meta name="description" content="Muhammad Arif Irfan bin Amir, a computer science student at Universiti Sains Malaysia. Explore my work in software engineering, databases and network design.">
+  <meta property="og:title" content="Arif Irfan — Software Engineering Portfolio">
+  <meta property="og:description" content="Five projects from my time studying computer science at Universiti Sains Malaysia.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/ai.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/highlands.png" as="image" fetchpriority="high">
+  <link rel="stylesheet" href="style.css">
+  <script src="portfolio.js" defer></script>
+  <script src="monogram.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#projects">Skip to projects</a>
+  <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0" aria-hidden="true">
+    <symbol id="mark" viewBox="0 0 236 138"><path fill="currentColor" d="M0 138 80 0h42.5L177 138h-46L96.7 49l-49 89zM193 138 138.8 0h41.9L235 138z"/></symbol>
+    <symbol id="globe" viewBox="0 0 24 24">
+      <g stroke="currentColor" stroke-width="1.4" fill="none"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.6" ry="10"/><path d="M2 12h20M4.5 5.5q7.5 4 15 0M4.5 18.5q7.5-4 15 0"/></g>
+    </symbol>
+    <symbol id="mail" viewBox="0 0 24 24">
+      <g stroke="currentColor" stroke-width="1.65" fill="none"><rect x="2" y="4.6" width="20" height="14.8" rx="3"/><path d="m3 6.3 9 7 9-7"/></g>
+    </symbol>
+    <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .8A11.5 11.5 0 0 0 8.4 23.2c.6.1.8-.2.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.7-1.3-1.7-1-.8.1-.8.1-.8 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.7.4-1.2.7-1.5-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.2-3.1 0 0 1-.4 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.6 3.2-1.2 3.2-1.2.7 1.6.3 2.8.1 3.1.8.8 1.3 1.9 1.3 3.2 0 4.4-2.7 5.4-5.3 5.7.4.3.8 1 .8 2.1v3.3c0 .4.2.7.8.6A11.5 11.5 0 0 0 12 .8Z"/></symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M3 1h18q2 0 2 2v18q0 2-2 2H3q-2 0-2-2V3q0-2 2-2Zm1.6 8.1V20h3.3V9.1zm1.6-5.5a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 1 0 0-3.8ZM10.1 20h3.4v-5.4c0-1.4.2-2.8 2-2.8 1.7 0 1.7 1.6 1.7 2.9V20h3.4v-6c0-2.9-.6-5.1-4-5.1-1.6 0-2.7.9-3.2 1.7h-.1V9.1h-3.2z"/></symbol>
+  </svg>
+  <header class="header">
+    <a class="brand" href="#home" aria-label="Arif Irfan, home"><svg aria-hidden="true"><use href="#mark"/></svg></a>
+    <nav id="navigation" aria-label="Sections">
+      <a href="#home" aria-current="location">Home</a>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+    </nav>
+    <a class="contact-link" href="#contact">Get in touch <svg aria-hidden="true"><use href="#mail"/></svg></a>
+    <button class="menu" aria-controls="navigation" aria-expanded="false" aria-label="Open menu"><i></i><i></i></button>
+  </header>
+  <main>
+    <section id="home" aria-label="Introduction">
+      <div class="landscape" aria-hidden="true">
+        <img src="assets/highlands.png" fetchpriority="high" width="1672" height="941" alt="">
+        <div class="mist"></div>
+      </div>
+      <div class="identity">
+        <h1><span>Arif</span> <span>Irfan</span></h1>
+        <button type="button" id="emblem" aria-label="Spin the 3D Arif Irfan monogram">
+          <img src="assets/ai-silver.svg" alt="">
+          <canvas aria-hidden="true"></canvas>
+        </button>
+      </div>
+      <div class="role">
+        <p>Software Engineering Student</p>
+        <p>Universiti Sains Malaysia</p>
+      </div>
+      <div class="base">
+        <div class="location"><svg aria-hidden="true"><use href="#globe"/></svg><div>Ipoh, Malaysia<time id="clock">MYT · UTC+8</time></div></div>
+        <a href="#projects" class="scroll"><span class="mouse" aria-hidden="true"></span>Scroll to explore</a>
+        <div class="social">
+          <a href="https://github.com/arif065" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#github"/></svg>GitHub</a>
+          <a href="https://www.linkedin.com/in/arif-irfan-411784388/" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="block" aria-labelledby="projects-title">
+      <div class="section-title reveal"><h2 id="projects-title">Selected projects</h2><span class="micro">2025 — 2026</span></div>
+      <div class="works">
+        <article class="work reveal">
+          <a href="#cloud" aria-haspopup="dialog"><div class="cover"><img src="assets/cloud.svg" alt="" loading="lazy" width="900" height="680"><span aria-hidden="true"></span></div>
+          <div class="work-label"><h3>Cloud Infrastructure Concept</h3><time>2026</time></div></a>
+          <p>Network architecture · Web design</p>
+        </article>
+        <article class="work reveal">
+          <a href="#queue" aria-haspopup="dialog"><div class="cover"><img src="assets/queue.svg" alt="" loading="lazy" width="900" height="680"><span aria-hidden="true"></span></div>
+          <div class="work-label"><h3>Food Ordering &amp; Queue Management</h3><time>2026</time></div></a>
+          <p>Java Swing · Data structures</p>
+        </article>
+        <article class="work reveal">
+          <a href="#security" aria-haspopup="dialog"><div class="cover"><img src="assets/security.svg" alt="" loading="lazy" width="900" height="680"><span aria-hidden="true"></span></div>
+          <div class="work-label"><h3>IoT Cybersecurity Report</h3><time>2026</time></div></a>
+          <p>Risk analysis · NIST Cybersecurity Framework</p>
+        </article>
+        <article class="work reveal">
+          <a href="#database" aria-haspopup="dialog"><div class="cover"><img src="assets/database.svg" alt="" loading="lazy" width="900" height="680"><span aria-hidden="true"></span></div>
+          <div class="work-label"><h3>Tuition Centre Database</h3><time>2025</time></div></a>
+          <p>Oracle SQL · Relational modelling</p>
+        </article>
+        <article class="work reveal">
+          <a href="#tasks" aria-haspopup="dialog"><div class="cover"><img src="assets/tasks.svg" alt="" loading="lazy" width="900" height="680"><span aria-hidden="true"></span></div>
+          <div class="work-label"><h3>Task Management Desktop App</h3><time>2025</time></div></a>
+          <p>JavaFX · SceneBuilder · MVC</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="block" id="about" aria-labelledby="about-title">
+      <div class="section-title reveal"><h2 id="about-title">About me</h2><svg aria-hidden="true"><use href="#mark"/></svg></div>
+      <div class="bio reveal">
+        <h3>Muhammad Arif Irfan bin Amir</h3>
+        <p>I’m from Ipoh, Perak. I study computer science at Universiti Sains Malaysia in Penang, where I’m majoring in software engineering.</p>
+        <p>My projects start with questions like how to keep food orders in sequence or how to store a student’s details once, even when they take several classes. I use Java and SQL to work through problems like these.</p>
+      </div>
+      <div class="record">
+        <h3 class="reveal">Education</h3>
+        <div>
+          <article class="reveal"><p class="micro">2024 – Present · Penang</p><h4>Universiti Sains Malaysia</h4><p>Bachelor of Computer Science, majoring in Software Engineering. Expected graduation in September 2028.</p></article>
+          <article class="reveal"><p class="micro">2023 – 2024 · Perak</p><h4>Kolej Matrikulasi Perak</h4><p>Matriculation in Physical Sciences. I earned a 4.00 CGPA across both semesters.</p></article>
+          <article class="reveal"><p class="micro">2018 – 2022 · Perak</p><h4>SMK Anderson</h4><p>Pure Science stream.</p></article>
+        </div>
+      </div>
+      <div class="record">
+        <h3 class="reveal">Technical skills</h3>
+        <div class="skills">
+          <article class="reveal"><h4>Programming &amp; interfaces</h4><p>Java, Python, C++, JavaScript, HTML, CSS, FXML, React, Node.js, JavaFX, SceneBuilder and Java Swing.</p></article>
+          <article class="reveal"><h4>Data &amp; architecture</h4><p>SQL, Oracle Database, relational modelling, normalisation, data structures and algorithms, MVC, system and network architecture.</p></article>
+          <article class="reveal"><h4>Web &amp; operations</h4><p>WordPress, cPanel, Jetpack, Microsoft Excel, documentation and prototyping, IoT cybersecurity and governance, business and financial strategy.</p></article>
+        </div>
+      </div>
+      <div class="record">
+        <h3 class="reveal">Recognition</h3>
+        <div class="skills">
+          <article class="reveal"><h4>Mathematics gold medal</h4><p>Confirm A Mathematics, Kolej Matrikulasi Perak.</p></article>
+          <article class="reveal"><h4>Certificate of Competency</h4><p lang="ms">Program Latihan Transformasi Digital — Usahawan IT Pilihan Utama dalam Era Revolusi Teknologi.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="block" id="experience" aria-labelledby="experience-title">
+      <div class="section-title reveal"><h2 id="experience-title">Experience</h2><span class="micro">2024 — 2026</span></div>
+      <div class="jobs">
+        <article class="reveal"><p class="micro">Mar 2025 – Sep 2026<br>Part-time · Ipoh</p>
+          <div><h3>Food Server</h3><h4>Nasi Ayam Fuziah Bazar Bulat</h4><p>I took orders, served tables and kept the kitchen and service team up to date during busy shifts.</p></div>
+        </article>
+        <article class="reveal"><p class="micro">Jun 2025 – Jun 2026<br>Part-time · Batu Kawan</p>
+          <div><h3>Production Operator</h3><h4>Sophic Automation Sdn Bhd via Dexcom (M) Sdn Bhd</h4><p>I operated production equipment, checked products against specifications and followed safety procedures while working with the team to meet daily targets.</p></div>
+        </article>
+        <article class="reveal"><p class="micro">Jun 2024 – Sep 2024<br>Full-time · Ipoh</p>
+          <div><h3>Storekeeper</h3><h4>99 Speedmart, 2292 PK Taman Bertuah</h4><p>I received deliveries from the warehouse, checked stock quality and arranged products according to the store layout.</p></div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer id="contact">
+    <div class="reveal">
+      <h2>Get in touch</h2>
+      <div class="email"><a href="mailto:arifirfan065@gmail.com">arifirfan065@gmail.com</a>
+        <button id="copy" aria-label="Copy email address"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5a2 2 0 0 0-2-2H6a3 3 0 0 0-3 3v7a2 2 0 0 0 2 2"/></svg></button>
+        <span id="status" role="status"></span>
+      </div>
+      <div class="networks"><a href="https://github.com/arif065" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/arif-irfan-411784388/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
+    </div>
+    <div class="credits"><span>© <span id="year">2026</span> Arif Irfan</span><button id="motion">Pause motion</button><a href="#home">Back to top</a></div>
+  </footer>
+  <dialog id="detail" aria-labelledby="detail-title">
+    <form method="dialog"><button aria-label="Close project" autofocus><span aria-hidden="true"></span></button></form>
+    <div id="contents"></div>
+    <button class="next">Next project</button>
+  </dialog>
+</body>
+</html>
