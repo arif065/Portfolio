@@ -74,30 +74,25 @@
   };
   // Project details are linked by hash so a particular project can be shared.
   const details={
-    cloud:[
-      "I designed network layouts and system architecture diagrams for a cloud database concept. The diagrams show how the different parts of the system connect.",
-      "I also worked on the website copy and wireframe to explain the infrastructure to visitors.",
-      "HTML, CSS, JavaScript and WordPress"
+    duitsense:[
+      "I contributed to the Gmail receipt importer in DuitSense, a personal finance app for Android. Users can review and edit amounts extracted from emails and PDF receipts before saving.",
+      "I checked the amounts against the original receipts and verified on Android that scanning a saved receipt again didn’t create a second expense.",
+      "Flutter, Gmail integration and Android functional testing"
+    ],
+    ppdk:[
+      "I tested the learning platform’s API to verify that teachers could see results only for their own classes.",
+      "I submitted the same work twice and checked the learner’s score in PostgreSQL to confirm that the second submission earned no extra points.",
+      "API access control testing, PostgreSQL and data validation"
     ],
     queue:[
       "I built a Java Swing interface for customers to place food orders. Each order joins the back of a queue, and the kitchen gets the oldest order first.",
       "I implemented the first-in, first-out queue with an array. Try adding a new order, then serve the next customer to see which order leaves.",
       "Java, Swing and an array-based FIFO queue"
     ],
-    security:[
-      "I analysed security risks for connected devices using the NIST Cybersecurity Framework. The report pairs the risks with ways to reduce them.",
-      "I also documented how to respond to an incident, from identifying a problem to recovering after it.",
-      "NIST Cybersecurity Framework, risk analysis and technical writing"
-    ],
     database:[
       "I translated a tuition centre’s business rules into an entity–relationship diagram, then wrote the database schema in Oracle SQL.",
       "I normalised the tables to third normal form. This keeps details about each entity in one place, so a change to a single record doesn’t require edits across many rows.",
       "Oracle SQL, entity–relationship modelling and third normal form"
-    ],
-    tasks:[
-      "I built a JavaFX desktop application to organise and filter tasks. I designed the interface in SceneBuilder and used FXML to define the layout.",
-      "I used the model–view–controller pattern to keep the task data and filtering logic separate from the interface.",
-      "Java, JavaFX, FXML, SceneBuilder and MVC"
     ]
   };
   const dialog=get("#detail"), contents=get("#contents"), keys=Object.keys(details);
@@ -117,31 +112,17 @@
     reset.onclick=()=>{queue=[101,102,103];next=104;show("")};
     reset.onclick();
   }
-  function taskDemo(box){
-    box.innerHTML='<h3>Task filter example</h3><div class="actions"><button>All</button><button>Open</button><button>Done</button></div><label><input type="checkbox" checked>Sketch the interface</label><label><input type="checkbox">Build the task list</label><label><input type="checkbox">Test the filters</label><p role="status"></p>';
-    const list=[...box.querySelectorAll("label")];
-    const filters=[...box.querySelectorAll("button")];
-    let active=0;
-    function update(){
-      filters.forEach((b,i)=>b.setAttribute("aria-pressed",String(active===i)));
-      list.forEach(item=>item.hidden=active!==0&&item.querySelector("input").checked!==(active===2));
-      const total=list.filter(item=>!item.hidden).length;
-      box.querySelector('[role="status"]').textContent=total?total+" of 3 tasks shown":"No tasks in this view.";
-    }
-    filters.forEach((b,i)=>b.onclick=()=>{active=i;update()});
-    box.onchange=update;update();
-  }
   function showProject(key){
     const link=get('.work a[href="#'+key+'"]');
     const [intro,note,stack]=details[key];
     current=key;
     if(!dialog.open)opener=link;
     contents.innerHTML='<img alt="" src="assets/'+key+'.svg"><div><time class="micro">'+link.querySelector("time").textContent+'</time><h2 id="detail-title">'+link.querySelector("h3").textContent+'</h2><p>'+intro+'</p><p>'+note+'</p><p class="tools">'+stack+'</p></div>';
-    if(key==="queue"||key==="tasks"){
+    if(key==="queue"){
       const demo=document.createElement("section");
       demo.className="demo";
       contents.lastElementChild.append(demo);
-      (key==="queue"?queueDemo:taskDemo)(demo);
+      queueDemo(demo);
     }
     if(!dialog.open)dialog.showModal();
     dialog.scrollTop=0;
