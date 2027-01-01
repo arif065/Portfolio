@@ -51,13 +51,11 @@ cd Portfolio
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-Open [the local site](http://127.0.0.1:8000/). There is no build step, package installation or API key. Test the mobile menu, direct project links and both examples after a change.
+Open [the local site](http://127.0.0.1:8000/). There is no build step, package installation or API key. Test the mobile menu, direct project links and the queue demo after a change.
 
 ## Publishing
 
-The [live portfolio](https://arif065.github.io/Portfolio/) is hosted on ChatGPT Sites. This repository contains the static source. Changes pushed to GitHub need to be published separately to update that link.
-
-The repository is also ready for GitHub Pages. A repository administrator can choose **Settings → Pages → Deploy from a branch**, select **main** and **/ (root)**, then save. After GitHub confirms the new address, update the links in this README to use the new domain and keep the section fragments.
+GitHub Pages publishes the [live portfolio](https://arif065.github.io/Portfolio/) automatically from the root of the `main` branch.
 
 ## Contact
 
